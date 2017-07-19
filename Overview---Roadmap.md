@@ -25,7 +25,7 @@
 ## Feature Page
   - [ ] Goals and Mockups
   - [ ] Current Active Branches
-  - [ ] Members working on branch
+    - [ ] Members working on branch
   - [ ] Recent Commits
   - [ ] Deadline / Status
   - [ ] Aggregated Notes/Outline/Docs
